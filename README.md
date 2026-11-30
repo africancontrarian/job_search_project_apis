@@ -8,9 +8,10 @@ Built for the **Playing Around with APIs** summative at African Leadership Unive
 
 | | |
 |---|---|
-| Live app (through the load balancer) | **[http://13.40.99.74](http://13.40.99.74)** |
+| Live app (through the load balancer) | **[http://18.175.249.169](http://18.175.249.169)** |
 | Demo video | *Link added after recording* |
-| Repository | **[github.com/africancontrarian/job_search_project_apis](https://github.com/africancontrarian/job_search_project_apis)** |
+| Backup link [Web-01] | **[http://3.8.48.84](http://3.8.48.84)* |
+| Backup link [Web-02] | **[http://18.170.99.43](http://18.170.99.43)* |
 
 ## The problem it solves
 
